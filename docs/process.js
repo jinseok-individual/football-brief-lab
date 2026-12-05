@@ -22,7 +22,7 @@ function processRows(table){
     if(!validDate(r.date)){excluded.push({r:r,why:'날짜 형식 틀림(YYYY-MM-DD 아님)'});return}
     var d=dayDiff(BASE,r.date);
     if(d<0){excluded.push({r:r,why:'범위 밖(기준일보다 미래)'});return}
-    if(d>RANGE_DAYS){excluded.push({r:r,why:'범위 밖(기준일 '+RANGE_DAYS+'일보다 오래됨)'});return}
+    if(d>=RANGE_DAYS){excluded.push({r:r,why:'범위 밖(기준일 '+RANGE_DAYS+'일보다 오래됨)'});return}
     if(r.gubun!=='국내'&&r.gubun!=='해외'){excluded.push({r:r,why:'구분이 국내/해외가 아님'});return}
     if(!/^https:\/\//.test(r.link)){excluded.push({r:r,why:'링크가 https://로 시작하지 않음'});return}
     cands.push(r)});
