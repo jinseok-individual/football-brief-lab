@@ -14,7 +14,7 @@
 ## ② 내 계정으로 가져가 켜는 법
 1. 이 저장소 오른쪽 위 **Fork**를 눌러 내 계정으로 가져갑니다.
 2. 내 저장소의 **Settings → Pages → Build and deployment → Source**를 **GitHub Actions**로 바꿉니다.
-3. **Actions** 탭에 들어가 "I understand my workflows, go ahead and enable them"(워크플로 켜기)를 누릅니다. fork한 저장소는 이 단계를 해야 워크플로가 돕니다.
+3. **Actions** 탭에 들어가 "I understand my workflows, go ahead and enable them"(워크플로 켜기)를 누릅니다. fork한 저장소는 이 단계를 해야 워크플로가 돕니다. 그래도 왼쪽 목록의 check-deploy가 Disabled이면, check-deploy를 눌러 나오는 **Enable workflow**를 한 번 더 누릅니다. 이 단계를 빼면 4번의 Run workflow가 보이지 않습니다.
 4. 왼쪽 **check-deploy**를 눌러 **Run workflow**를 누릅니다.
 5. 2~3분 뒤 `https://(내 계정).github.io/football-brief-lab/`을 엽니다.
 - 예약 실행(매일 아침)은 fork한 저장소에서는 따로 켜야 돕니다. 수동 실행(4번)만으로도 사이트는 뜹니다.
